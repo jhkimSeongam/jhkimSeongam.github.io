@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>나의 포트폴리오</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎨 나의 포트폴리오</h1>
+  <p>디자인 · 웹 · 영상 프로젝트</p>
+</header>
+
+<section class="filter">
+  <button onclick="filterSelection('all')">전체</button>
+  <button onclick="filterSelection('design')">디자인</button>
+  <button onclick="filterSelection('web')">웹</button>
+  <button onclick="filterSelection('video')">영상</button>
+</section>
+
+<section class="gallery">
+
+  <div class="card design">
+    <img src="https://picsum.photos/300/200?1">
+    <h3>브랜드 로고 디자인</h3>
+    <button onclick="openModal('브랜드 로고 디자인')">작품보러가기</button>
+  </div>
+
+  <div class="card web">
+    <img src="https://picsum.photos/300/200?2">
+    <h3>카페 홍보 웹사이트</h3>
+    <button onclick="openModal('카페 홍보 웹사이트')">작품보러가기</button>
+  </div>
+
+  <div class="card video">
+    <img src="https://picsum.photos/300/200?3">
+    <h3>학교 홍보 영상</h3>
+    <button onclick="openModal('학교 홍보 영상')">작품보러가기</button>
+  </div>
+
+</section>
+
+<!-- 모달창 -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p>이 작품은 기획 → 디자인 → 제작 → 피드백 과정을 거쳐 완성되었습니다.</p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 나의 포트폴리오</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
